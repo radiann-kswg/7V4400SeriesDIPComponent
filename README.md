@@ -4,7 +4,7 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 
 ラストラステクニカ・インストゥルメントの4値論理IC基板 `7V44` 系列です。小さなPCB基板をDIP互換部品として扱い、7400シリーズや4000シリーズのようなロジックICとして使える形を目指します。
 
-3値系とはコンセプトが異なる別規格として展開します。3値系は [7V3400SeriesDIPComponent](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) を参照してください。
+本リポジトリは4値系の仕様と設計を管理します。他系列の仕様は [3値系](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) と [5値系](https://github.com/radiann-kswg/7V5400SeriesDIPComponent) の各リポジトリを参照してください。
 
 ## 現在の状態
 
@@ -25,8 +25,6 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 | GNDピン | 左下 |
 
 2026-12-17に等間隔の電圧配置から、6 Vを基底とする平衡4進の配置へ変更しました。6 Vを境に符号を判定し、1.5 Vと10.5 Vで下位値（大きさ）を判定します。公称電源時の最上位レベルは電源レールに一致します。電圧と記号の対応、各境界の計算、電源変動時の扱いは [仕様概要](docs/SPEC.md#6-vを基底とする4値判定) を参照してください。
-
-5値論理の `7V54` 系列（0／3／6／9／12 V）は検討候補です。採用前に、既存の54系TTLとの混同を確認します。
 
 ## 型番体系
 
