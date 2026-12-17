@@ -1,6 +1,6 @@
 # 7V4400SeriesDIPComponent
 
-LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB components (12V, 0/4/8/12V levels).
+LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB components (12V, balanced quaternary 0/3/9/12V levels).
 
 ラストラステクニカ・インストゥルメントの4値論理IC基板 `7V44` 系列です。小さなPCB基板をDIP互換部品として扱い、7400シリーズや4000シリーズのようなロジックICとして使える形を目指します。
 
@@ -15,15 +15,17 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 | 項目 | 目標 |
 |---|---|
 | 電源 | 12V単電源（動作範囲の目標: 10.8〜13.2V） |
-| 論理レベル | 0V / 4V / 8V / 12V |
-| 入力しきい値 | 2V / 6V / 10V |
+| 論理レベル | 0V / 3V / 9V / 12V（基底電圧6V中心の平衡4進: -3 / -1 / +1 / +3、単位3V） |
+| 入力しきい値 | 1.5V / 6V / 10.5V（6Vは符号判定） |
 | 出力レベル誤差 | 定格負荷時 ±0.25V以内 |
-| ノイズマージン | 約1.75V |
+| ノイズマージン | 最小約1.25V（符号判定約2.75V） |
 | 基板形状 | 列間隔7.62mm、2.54mmピッチ、長さはDIP28相当まで |
 | 電源ピン | 右上 |
 | GNDピン | 左下 |
 
-最上位レベル12Vは電源レールに一致するため、出力段と入力判定回路はレール際の動作を前提に設計・実測します。詳細は [docs/SPEC.md](docs/SPEC.md) を参照してください。
+2026-12-17に、論理レベルを均一間隔の0V / 4V / 8V / 12Vから平衡4進の0V / 3V / 9V / 12Vへ変更しました。基底電圧6Vを中心に符号と下位値（大きさ）を分けて検出しやすくするためです。最上位レベル12Vは電源レールに一致するため、出力段と入力判定回路はレール際の動作を前提に設計・実測します。詳細は [docs/SPEC.md](docs/SPEC.md) を参照してください。
+
+副次案として、0V / 3V / 6V / 9V / 12Vの5値論理 `7V54` 系列も検討対象に置きます。これは未確定の構想であり、系列として確定したものではありません。採用を検討する場合は、既存の54系TTLとの混同レビューが必要です。
 
 ## 型番体系
 
