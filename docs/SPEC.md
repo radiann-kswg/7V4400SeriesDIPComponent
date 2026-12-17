@@ -79,7 +79,7 @@ DIPの本数は74x00シリーズと同様に型番から省略します。ピン
 
 ## 論理の定義と検証
 
-論理の定義は、サブモジュール `logic/`（[quadit-logic](https://github.com/radiann-kswg/quadit-logic)）を参照します。検証では、公称電圧の低い順に 0〜3（`W`／`X`／`Y`／`Z`）を当てます。04 は `not_(x)`、00（NMIN）は `not_(min(a, b))`、02（NMAX）は `not_(max(a, b))` と照合します。quadit-logic の `nand`・`nor` は2ビットごとの演算で、NMIN・NMAXとは (1, 2) と (2, 1) の結果が違うため使いません。この対応は検証用の読み方で、IS方式の内部二値符号の割り当ては未決です。真理値表は未作成のため、照合は未実施です。取得は `git submodule update --init logic` です。
+論理の定義は、サブモジュール `logic/`（[quadit-logic](https://github.com/radiann-kswg/quadit-logic)）を参照します。検証では、公称電圧の低い順に 0〜3（`W`／`X`／`Y`／`Z`）を当てます。04 は `not_(x)`、00（NMIN）は `nmin(a, b)`（`not_(min(a, b))`）、02（NMAX）は `nmax(a, b)`（`not_(max(a, b))`） と照合します。quadit-logic の `nand`・`nor` は2ビットごとの演算で、NMIN・NMAXとは (1, 2) と (2, 1) の結果が違うため使いません。この対応は検証用の読み方で、IS方式の内部二値符号の割り当ては未決です。真理値表は未作成のため、照合は未実施です。取得は `git submodule update --init logic` です。
 
 ![図3 論理検証用サブモジュール logic/ と値・関数の対応](images/logic_map.png)
 
