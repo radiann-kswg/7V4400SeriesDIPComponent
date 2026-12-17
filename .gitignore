@@ -1,0 +1,16 @@
+# KiCad local and generated files
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.sch-bak
+*.lck
+_autosave*
+fp-info-cache
+*.drc
+*.erc
+*.rpt
+*.net
+
+# Operating system files
+.DS_Store
+Thumbs.db
