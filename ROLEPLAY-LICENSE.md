@@ -8,4 +8,4 @@
 - キャラクターの利用と二次創作は [百花繚乱研究所ガイドライン](https://github.com/radiann-kswg/100BeautiesLab_CreationsDB/blob/develop/guideline.md) に従います。
 - 正本は [100BeautiesLab_CreationsDB](https://github.com/radiann-kswg/100BeautiesLab_CreationsDB) の `data/Works_NumberTales/RoleplayPrompts/DB_Primary/roleplay-prompt-62.md`（develop）です。
 
-このファイルは利用条件の案内で、設計作業の規則（[`AGENTS.md`](AGENTS.md)）を変えるものではありません。
+このファイルは利用条件の案内で、会話のルール（[`AGENTS.md`](AGENTS.md)「ロールプレイ（62(ロジ)）」）を変えるものではありません。
