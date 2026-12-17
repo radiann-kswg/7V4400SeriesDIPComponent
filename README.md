@@ -43,6 +43,12 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 - `7V44AL00P` / `7V44IS00P`: NMIN（74x00対応）
 - `7V44AL02P` / `7V44IS02P`: NMAX（74x02対応）
 
+## 論理の定義と検証
+
+論理の定義は、サブモジュール `logic/`（[quadit-logic](https://github.com/radiann-kswg/quadit-logic)）を参照します。検証では、公称電圧の低い順に 0〜3（`W`／`X`／`Y`／`Z`）を当てます。04 は `not_(x)`、00（NMIN）は `not_(min(a, b))`、02（NMAX）は `not_(max(a, b))` と照合します。quadit-logic の `nand`・`nor` は2ビットごとの演算で、NMIN・NMAXとは (1, 2) と (2, 1) の結果が違うため使いません。この対応は検証用の読み方で、IS方式の内部二値符号の割り当ては未決です。真理値表は未作成のため、照合は未実施です。取得は `git submodule update --init logic` です。
+
+![図3 論理検証用サブモジュール logic/ と値・関数の対応](docs/images/logic_map.png)
+
 ## 展開方針
 
 3値系でレベル再生と仕様化の型ができてから、4値系のゲートと表示用インターフェースへ展開します。最初の試作範囲は、3値系の結果を見て確定します。
@@ -62,6 +68,7 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 ├── docs/
 │   └── SPEC.md
 ├── datasheets/       # 型番ごとのデータシート
+├── logic/            # 論理検証用サブモジュール（quadit-logic。導入済み）
 ├── hardware/         # 型番ごとのKiCadプロジェクト、ガーバー、BOM、組立手順
 ├── symbols/          # KiCad用シンボル
 └── footprints/       # KiCad用フットプリント
