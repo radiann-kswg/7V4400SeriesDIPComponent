@@ -12,6 +12,6 @@ When reusing the documentation, provide appropriate credit, a link to the
 license, and an indication of whether changes were made.
 
 Hardware design data (KiCad projects, Gerber data, and BOMs) is licensed
-separately under the MIT License; see `LICENSE`. The LustrousTechnica
-branding (logo and marking design) is handled separately under CC BY-NC;
-see `LICENSE-BRANDING.md`.
+separately under the MIT License. See `LICENSE` for the design data and
+`LICENSE-BRANDING.md` for the PenchantManufacture lettering and the
+LustrousTechnica emblem.

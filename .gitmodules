@@ -1,3 +1,6 @@
 [submodule "logic"]
 	path = logic
 	url = https://github.com/radiann-kswg/quadit-logic
+[submodule "branding/PenchantManufacture"]
+	path = branding/PenchantManufacture
+	url = https://github.com/radiann-kswg/PenchantManufacture_ImageAssets.git
