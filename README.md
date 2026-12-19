@@ -28,7 +28,7 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 
 ![図1 論理レベルと判定境界（5 V中心）](docs/images/levels.png)
 
-中間2段は承認コメントで3.33 V／6.67 V、図1で3.3 V／6.7 Vと表示しています。いずれも丸め表示です。5 Vは符号の判定境界です。電源下限での余裕や負荷ごとの遅延比較は [仕様概要](docs/SPEC.md#5-vを中心とする4値判定) を参照してください。
+中間2段は承認コメントと図1で3.33 V／6.67 Vと表示しています。丸め表示です。5 Vは符号の判定境界です。電源下限での余裕や負荷ごとの遅延比較は [仕様概要](docs/SPEC.md#5-vを中心とする4値判定) を参照してください。
 
 **3.3 V GPIO・I²Cへ4値信号を直結しないでください。** Raspberry Pi・ESP32の入出力条件と変換案を [3.3 V機器との接続](docs/SPEC.md#33-v機器との接続) に示します。
 
