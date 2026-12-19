@@ -1,6 +1,6 @@
 # 7V4400SeriesDIPComponent
 
-LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB components (12V, balanced quaternary 0/3/9/12V levels).
+LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB components (12 V supply, four equally spaced levels from 0 to 10 V).
 
 ラストラステクニカ・インストゥルメントの4値論理IC基板 `7V44` 系列です。小さなPCB基板をDIP互換部品として扱い、7400シリーズや4000シリーズのようなロジックICとして使える形を目指します。
 
@@ -15,18 +15,20 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 | 項目 | 目標 |
 |---|---|
 | 電源 | 12V単電源（動作範囲の目標: 10.8〜13.2V） |
-| 公称論理レベル | 0 V / 3 V / 9 V / 12 V |
+| 公称論理レベル | 0、10/3、20/3、10 V（固定） |
 | 平衡4進の表記 | −3 / −1 / +1 / +3（上記電圧に順に対応） |
-| 入力しきい値の設計値 | 1.5 V / 6 V / 10.5 V（隣接レベルの中点） |
+| 入力しきい値の設計値 | 5/3、5、25/3 V（隣接レベルの中点） |
 | 出力レベル誤差 | 定格負荷時 ±0.25V以内 |
-| ノイズマージンの見積もり | 外側の2境界で各1.25 V、中央で2.75 V（出力誤差のみ考慮） |
+| ノイズマージンの見積もり | 全境界で約1.417 V（出力誤差のみ考慮） |
 | 基板形状 | 列間隔7.62mm、2.54mmピッチ、幅20 mm以下、長さはDIP28相当まで |
 | 電源ピン | 右上 |
 | GNDピン | 左下 |
 
-![図1 論理レベルと判定境界（6 V 基底）](docs/images/levels.png)
+![図1 論理レベルと判定境界（5 V中心）](docs/images/levels.png)
 
-2026-12-17に等間隔の電圧配置から、6 Vを基底とする平衡4進の配置へ変更しました。6 Vを境に符号を判定し、1.5 Vと10.5 Vで下位値（大きさ）を判定します。公称電源時の最上位レベルは電源レールに一致します。電圧と記号の対応、各境界の計算、電源変動時の扱いは [仕様概要](docs/SPEC.md#6-vを基底とする4値判定) を参照してください。
+2026-12-19に、12 V単電源のまま0～10 Vを正確に3等分する方式を採用しました。3.3 Vと6.7 Vは丸め表示です。5 Vは符号の境界です。電源下限での余裕と、総負荷100 pFと10入力・総負荷500 pFの2条件での遅延比較は [仕様概要](docs/SPEC.md#5-vを中心とする4値判定) を参照してください。
+
+**3.3 V GPIO・I²Cへ4値信号を直結しないでください。** Raspberry Pi・ESP32の入出力条件と変換案を [3.3 V機器との接続](docs/SPEC.md#33-v機器との接続) に示します。
 
 ## 型番体系
 
