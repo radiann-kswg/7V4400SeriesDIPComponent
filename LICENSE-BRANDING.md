@@ -20,6 +20,9 @@ is © 2026 RadianN_kswg / ラジアン（柏木主税）, and is provided under
 copies of the master in the
 [LustrousTechnica_Instrument repository](https://github.com/radiann-kswg/LustrousTechnica_Instrument/tree/main/brand).
 The emblem is not covered by the MIT License or by CC BY 4.0 for documentation.
+The [nameplate](branding/nameplate/README.md) combines the emblem with the
+PenchantManufacture lettering (CC BY 4.0). It is distributed under CC BY-NC 4.0
+as a whole; keep both credits.
 
 ## Hardware and documentation
 
