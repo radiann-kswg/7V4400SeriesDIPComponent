@@ -48,7 +48,7 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 
 型番は `7V44` ＋ 実装方式記号 ＋ ロジック番号 ＋ `P` です。DIPの本数は74x00シリーズと同様に型番から省略し、ピン数はデータシートとピン配置図で明示します。
 
-![図2 型番の読み方](docs/images/part_number.png)
+![図2 型番の読み方とロジック番号（番号の状態と番号帯は番号台帳による）](docs/images/part_number.png)
 
 - `AL`: 純多値方式。`ALpha` の略。信号が最初から最後まで多値電圧で進む
 - `IS`: 実用方式。内部は二値符号化で処理し、出力で多値電圧を再生する。命名は自創作「アンオースドロジカ」の汎用素子と同じ
