@@ -1,5 +1,7 @@
 # 7V4400SeriesDIPComponent
 
+[登録8型番の検証計画](docs/VALIDATION.md) · 試作範囲と端子は未決
+
 LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB components (12 V supply, four equally spaced levels from 0 to 10 V).
 
 ラストラステクニカ・インストゥルメントの4値論理IC基板 `7V44` 系列です。小さなPCB基板をDIP互換部品として扱い、7400シリーズや4000シリーズのようなロジックICとして使える形を目指します。
