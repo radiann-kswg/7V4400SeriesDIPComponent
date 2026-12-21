@@ -8,6 +8,16 @@ LustrousTechnica 7V44 series: quaternary logic ICs as DIP-compatible PCB compone
 
 本リポジトリは4値系の仕様と設計を管理します。他系列の仕様は [3値系](https://github.com/radiann-kswg/7V3400SeriesDIPComponent) と [5値系](https://github.com/radiann-kswg/7V5400SeriesDIPComponent) の各リポジトリを参照してください。
 
+## ひと目でわかる 7V44
+
+| 問い | 答え |
+|---|---|
+| どんな部品か | 0〜10 V を正確に3等分した4段（0、10/3、20/3、10 V）で、1桁の4値（W／X／Y／Z）を表す論理ICです。DIP互換の小さな基板で作ります |
+| 何ができるか | 04 インバータ、00 NMIN、02 NMAX、900 表示・入力を、それぞれAL／ISの2方式で検討しています（登録8型番）。機能は検討例です |
+| 2つの方式 | AL は最後まで多値電圧のまま処理し、IS は内部で二値に符号化してから出力で4値に戻します（考え方は3値系と同じ） |
+| 今どこまで | 公称論理レベルは正式仕様です。回路の詳細設計は3値系の試作後で、[検証計画](docs/VALIDATION.md)（図5）は計画案です |
+| 読む順番 | この README → [仕様概要](docs/SPEC.md) → [検証計画](docs/VALIDATION.md) |
+
 ## 現在の状態
 
 **7V44の公称論理レベルは、固定10 Vを正確に3等分した4段階です。** [2026-12-19の所有者承認（#4）](https://github.com/radiann-kswg/7V4400SeriesDIPComponent/issues/4#issuecomment-7862207951) に基づき、12 V単電源で0 V、10/3 V、20/3 V、10 Vを使います。
