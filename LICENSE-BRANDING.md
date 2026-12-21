@@ -14,11 +14,12 @@ and note any further changes.
 
 ## LustrousTechnica emblem
 
-RadianN plans to draw the original emblem and publish it under Creative
-Commons Attribution-NonCommercial (CC BY-NC). The exact version will be
-confirmed before publication.
-
-- CC BY-NC license information: https://creativecommons.org/licenses/by-nc/
+The LustrousTechnica Instrument emblem in [`docs/brand/`](docs/brand/README.md)
+is © 2026 RadianN_kswg / ラジアン（柏木主税）, and is provided under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The files are
+copies of the master in the
+[LustrousTechnica_Instrument repository](https://github.com/radiann-kswg/LustrousTechnica_Instrument/tree/main/brand).
+The emblem is not covered by the MIT License or by CC BY 4.0 for documentation.
 
 ## Hardware and documentation
 
