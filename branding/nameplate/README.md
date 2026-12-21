@@ -1,6 +1,6 @@
 # 銘板（紋章と社名）
 
-ラストラステクニカ・インストゥルメントの紋章と、[PenchantManufacture](../PenchantManufacture/) で組んだ社名「LUSTROUSTECHNICA INSTRUMENT」を並べた銘板です。README の冒頭と資料の表紙に使います。基板の烙印（紋章と型番）は [図6](../../docs/images/brand.png) を参照してください。
+ラストラステクニカ・インストゥルメントの紋章と、[PenchantManufacture](../PenchantManufacture/) で組んだ社名「LustrousTechnica INSTRUMENT」を並べた銘板です。README の冒頭と資料の表紙に使います。基板の烙印（紋章と型番）は [図6](../../docs/images/brand.png) を参照してください。
 
 | ファイル | 用途 |
 | --- | --- |
