@@ -5,7 +5,7 @@
 | 図 | ファイル | 内容 | 掲載先 | 原稿 |
 |:---|:---|:---|:---|:---|
 | 図1 | [levels.png](levels.png) | 論理レベルと判定境界（5 V中心。公称間隔 1：1：1、符号の境界と大きさの境界を線種で区別） | README、SPEC | `docs/SPEC.md` |
-| 図2 | [part_number.png](part_number.png) | 型番の読み方とロジック番号（番号の決まり、登録済・予約・仮予約・保留・欠番、番号帯） | README、SPEC | [番号台帳](../LOGIC_NUMBERS.md) |
+| 図2 | [part_number.png](part_number.png) | 型番の読み方とロジック番号（旧版・2026-12-21） | 改訂まで掲載休止 | [番号台帳](../LOGIC_NUMBERS.md) |
 | 図3 | [logic_map.png](logic_map.png) | 論理検証用サブモジュール `logic/`（quadit-logic）と値・関数の対応 | README、SPEC | `logic/`、`docs/SPEC.md` |
 | 図4 | [io33.png](io33.png) | 3.3 V機器との接続（電圧軸上の3.3 V GPIO の出力条件と第1境界、信号方向ごとの扱い） | SPEC「3.3 V機器との接続」 | `docs/SPEC.md` |
 | 図5 | [validation.png](validation.png) | 型番別の検証計画（試す電圧、共通の記録、8型番の試験入力と見るところ、進める順番） | VALIDATION | `docs/VALIDATION.md` |
@@ -21,6 +21,8 @@
 - 各図の頁頭は烙印です。左上の社名を PenchantManufacture の輪郭、右上をラストラステクニカの紋章（`docs/brand/`）にしました（2026-12-21、それまでは点線枠で場所だけを確保）。図6に烙印の組み方をまとめています。紋章は CC BY-NC 4.0 で、図の CC BY 4.0 の対象に含みません。
 
 ## 編集元と再出力
+
+- **図2は清書待ち（2026-12-25）**　Claude Design で[対応番号の予約表](../LOGIC_NUMBERS.md#740040004500系に対応する予約)に合わせ、`4056`・`4500`・`4511` を追加して予約を40件に更新する。「欠番・廃止」欄から `4500～4599` を外し、番号帯の取り消し線を除く。`40xx`・`45xx` は4000／4500系の対応機能専用と記す。`5Mxx` の廃止、型番例、他の番号の状態は維持する。下記の寸法で再出力し、台帳と照合後に README・SPEC への掲載を再開する。
 
 - 編集元は Claude Design のキャンバス「7V4400SeriesDIPComponent 図解」の頁「7V44：系列の約束」（図1〜図4）と「7V44：検証計画」（図5）です。2026-12-19の一時的な SVG 原稿（levels.svg・logic_map.svg）はキャンバスへ清書したため削除しました。
 - PNG は各アートボードを幅 1040 px の 2 倍で撮影し、64 色に減色しています。
